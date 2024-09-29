@@ -1,5 +1,3 @@
-# Parser
-
 ## Data Sample
 
 The following sample was created from my `bash` `history`, and examples from a couple of man pages:
