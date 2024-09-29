@@ -13,7 +13,6 @@ sudo vi /etc/routes
 ls -lAR
 ls -lAR /home/zaphod/
 ls -lA --recursive /home/zaphod/
-composer require laminas/laminas-mezzio
 nvim --version
 git merge --allow-unrelated-histories master
 composer require laminas/laminas-log
@@ -45,7 +44,6 @@ $samples = [
     'ls -lAR',
     'ls -lAR /home/zaphod/',
     'ls -lA --recursive /home/zaphod/',
-    'composer require laminas/laminas-mezzio',
     'nvim --version',
     'git merge --allow-unrelated-histories master',
     'composer require laminas/laminas-log',
@@ -172,14 +170,6 @@ Command: ls
 Flags: l, A
 Verbose Flag: recursive
 Subcommand / Argument: /home/zaphod/
-
------------------------------------------------------------------------------
-
-Input: composer require laminas/laminas-mezzio
-
-Command: composer
-Subcommand / Argument: require
-Subcommand / Argument: laminas/laminas-mezzio
 
 -----------------------------------------------------------------------------
 
