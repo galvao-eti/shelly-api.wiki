@@ -91,3 +91,149 @@ foreach($samples as $input) {
     echo PHP_EOL;
 }
 ```
+
+### Result
+
+```
+-----------------------------------------------------------------------------
+
+Input: exit 0
+
+Command: exit
+Subcommand / Argument: 0
+
+-----------------------------------------------------------------------------
+
+Input: rm -rf ~/foo/test/
+
+Command: rm
+Flags: r, f
+Subcommand / Argument: ~/foo/test/
+
+-----------------------------------------------------------------------------
+
+Input: cd bin/
+
+Command: cd
+Subcommand / Argument: bin/
+
+-----------------------------------------------------------------------------
+
+Input: ping www.google.com
+
+Command: ping
+Subcommand / Argument: www.google.com
+
+-----------------------------------------------------------------------------
+
+Input: zypper se traceroute
+
+Command: zypper
+Subcommand / Argument: se
+Subcommand / Argument: traceroute
+
+-----------------------------------------------------------------------------
+
+Input: sudo zypper in traceroute
+
+Command: sudo
+Subcommand / Argument: zypper
+Subcommand / Argument: in
+Subcommand / Argument: traceroute
+
+-----------------------------------------------------------------------------
+
+Input: sudo vi /etc/routes
+
+Command: sudo
+Subcommand / Argument: vi
+Subcommand / Argument: /etc/routes
+
+-----------------------------------------------------------------------------
+
+Input: ls -lAR
+
+Command: ls
+Flags: l, A, R
+
+-----------------------------------------------------------------------------
+
+Input: ls -lAR /home/zaphod/
+
+Command: ls
+Flags: l, A, R
+Subcommand / Argument: /home/zaphod/
+
+-----------------------------------------------------------------------------
+
+Input: ls -lA --recursive /home/zaphod/
+
+Command: ls
+Flags: l, A
+Verbose Flag: recursive
+Subcommand / Argument: /home/zaphod/
+
+-----------------------------------------------------------------------------
+
+Input: composer require laminas/laminas-mezzio
+
+Command: composer
+Subcommand / Argument: require
+Subcommand / Argument: laminas/laminas-mezzio
+
+-----------------------------------------------------------------------------
+
+Input: nvim --version
+
+Command: nvim
+Verbose Flag: version
+
+-----------------------------------------------------------------------------
+
+Input: git merge --allow-unrelated-histories master
+
+Command: git
+Subcommand / Argument: merge
+Verbose Flag: allow-unrelated-histories
+Subcommand / Argument: master
+
+-----------------------------------------------------------------------------
+
+Input: composer require laminas/laminas-log
+
+Command: composer
+Subcommand / Argument: require
+Subcommand / Argument: laminas/laminas-log
+
+-----------------------------------------------------------------------------
+
+Input: chown -R zaphod:wwwrun /srw/www/htdocs/
+
+Command: chown
+Flag: R
+Subcommand / Argument: zaphod:wwwrun
+Subcommand / Argument: /srw/www/htdocs/
+
+-----------------------------------------------------------------------------
+
+Input: git push --set-upstream origin master
+
+Command: git
+Subcommand / Argument: push
+Verbose Flag: set-upstream
+Subcommand / Argument: origin
+Subcommand / Argument: master
+
+-----------------------------------------------------------------------------
+
+Input: ls --classify=always
+
+Command: ls
+Verbose Flag: classify with value: always
+
+-----------------------------------------------------------------------------
+
+Input: exit
+
+Command: exit
+```
